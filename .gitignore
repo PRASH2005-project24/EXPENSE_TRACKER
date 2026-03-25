@@ -1,4 +1,20 @@
+# Dependencies
 node_modules/
 __pycache__/
-.env
 *.pyc
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Build output
+frontend/build/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
